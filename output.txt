@@ -5,7 +5,7 @@
 -- Sustain Pedal: OFF --
 -- Midi Spoofer: OFF --
 
-bpm = 115
+bpm = 120
 
 loadstring(game:HttpGet("https://hellohellohell0.com/talentless-raw/loader_main.lua", true))()
 
